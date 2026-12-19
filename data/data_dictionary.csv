@@ -1,0 +1,28 @@
+file,field,type,description
+slab_takeoff_reference.csv,reference_id,string,Reference id.
+slab_takeoff_reference.csv,length_ft,number,Length ft.
+slab_takeoff_reference.csv,width_ft,number,Width ft.
+slab_takeoff_reference.csv,thickness_in,number,Thickness in.
+slab_takeoff_reference.csv,waste_pct,number,Waste pct.
+slab_takeoff_reference.csv,raw_volume_ft3,number,Raw volume ft3.
+slab_takeoff_reference.csv,estimated_volume_ft3,number,Estimated volume ft3.
+slab_takeoff_reference.csv,estimated_volume_yd3,number,Estimated volume yd3.
+slab_takeoff_reference.csv,estimated_volume_m3,number,Estimated volume m3.
+slab_takeoff_reference.csv,order_increment_yd3,number,Order increment yd3.
+slab_takeoff_reference.csv,ready_mix_order_yd3,number,Ready mix order yd3.
+slab_takeoff_reference.csv,bags_40lb,number,Bags 40lb.
+slab_takeoff_reference.csv,bags_50lb,number,Bags 50lb.
+slab_takeoff_reference.csv,bags_60lb,number,Bags 60lb.
+slab_takeoff_reference.csv,bags_80lb,number,Bags 80lb.
+slab_takeoff_reference.csv,placed_weight_lb_at_150_pcf,number,Placed weight lb at 150 pcf.
+slab_takeoff_reference.csv,record_type,string,"Whether the row is source-listed, derived by formula or a synthetic scenario."
+slab_takeoff_reference.csv,methodology_url,string,ConcreteSketch page documenting the formula and scope.
+bag_yield_reference.csv,product_standard,string,Product standard.
+bag_yield_reference.csv,bag_size_lb,number,Bag size lb.
+bag_yield_reference.csv,nominal_yield_ft3,number,Nominal yield ft3.
+bag_yield_reference.csv,nominal_yield_l,number,Nominal yield l.
+bag_yield_reference.csv,yield_basis,string,Yield basis.
+bag_yield_reference.csv,verification_status,string,Source/provenance verification label; not an engineering certification.
+bag_yield_reference.csv,source_url,string,Direct source or methodology URL for the row.
+bag_yield_reference.csv,last_verified,string,Date the source or methodology was last checked (YYYY-MM-DD).
+bag_yield_reference.csv,scope,string,"Applicability, exclusions and required field confirmation."

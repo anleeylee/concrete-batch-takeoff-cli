@@ -1,0 +1,171 @@
+{
+  "name": "concrete-slab-takeoff-reference",
+  "title": "Concrete Slab Takeoff Reference Tables",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "homepage": "https://concretesketch.com/",
+  "resources": [
+    {
+      "name": "slab_takeoff_reference",
+      "path": "slab_takeoff_reference.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "reference_id",
+            "type": "string"
+          },
+          {
+            "name": "length_ft",
+            "type": "number"
+          },
+          {
+            "name": "width_ft",
+            "type": "number"
+          },
+          {
+            "name": "thickness_in",
+            "type": "number"
+          },
+          {
+            "name": "waste_pct",
+            "type": "number"
+          },
+          {
+            "name": "raw_volume_ft3",
+            "type": "number"
+          },
+          {
+            "name": "estimated_volume_ft3",
+            "type": "number"
+          },
+          {
+            "name": "estimated_volume_yd3",
+            "type": "number"
+          },
+          {
+            "name": "estimated_volume_m3",
+            "type": "number"
+          },
+          {
+            "name": "order_increment_yd3",
+            "type": "number"
+          },
+          {
+            "name": "ready_mix_order_yd3",
+            "type": "number"
+          },
+          {
+            "name": "bags_40lb",
+            "type": "number"
+          },
+          {
+            "name": "bags_50lb",
+            "type": "number"
+          },
+          {
+            "name": "bags_60lb",
+            "type": "number"
+          },
+          {
+            "name": "bags_80lb",
+            "type": "number"
+          },
+          {
+            "name": "placed_weight_lb_at_150_pcf",
+            "type": "number"
+          },
+          {
+            "name": "record_type",
+            "type": "string"
+          },
+          {
+            "name": "methodology_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "bag_yield_reference",
+      "path": "bag_yield_reference.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "product_standard",
+            "type": "string"
+          },
+          {
+            "name": "bag_size_lb",
+            "type": "number"
+          },
+          {
+            "name": "nominal_yield_ft3",
+            "type": "number"
+          },
+          {
+            "name": "nominal_yield_l",
+            "type": "number"
+          },
+          {
+            "name": "yield_basis",
+            "type": "string"
+          },
+          {
+            "name": "verification_status",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified",
+            "type": "string"
+          },
+          {
+            "name": "scope",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "data_dictionary",
+      "path": "data_dictionary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "file",
+            "type": "string"
+          },
+          {
+            "name": "field",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

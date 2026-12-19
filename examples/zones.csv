@@ -1,0 +1,5 @@
+job_id,zone_id,shape,operation,length_ft,width_ft,end_width_ft,diameter_ft,thickness_in,quantity
+J-001,Z1,rectangle,add,20,10,,,4,1
+J-001,Z2,rectangle,subtract,2,2,,,4,1
+J-002,Z1,apron,add,12,10,16,,5,1
+J-003,Z1,circle,add,,,,12,4,2
